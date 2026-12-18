@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Explora SV</title>
+  <meta name="description" content="Portal turístico con los mejores destinos de las 7 regiones de El Salvador.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  
+</head>
+<body>
+  <header class="encabezado">
+    <a class="logo" href="index.html">Explora <span>SV</span></a>
+    <nav class="menu" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+        <li><a href="destinos.html">Destinos</a></li>
+        <li><a href="favoritos.html">Favoritos</a></li>
+        <li><a href="planifica.html">Planifica tu viaje</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </nav>
+  </header> 
+
+  <main>
+    <section class="hero">
+      <div class="hero-contenido">
+        <h1>Descubre El Salvador</h1>
+        <p>Volcanes, playas de surf, pueblos coloniales y cascadas: todo a pocas horas de distancia.</p>
+        <a class="boton boton-grande" href="destinos.html">Explorar destinos</a>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <h2>Descubre por región</h2>
+      <p class="seccion-intro">El país tiene 7 regiones turísticas. Elige una y encuentra qué hacer.</p>
+      <ul class="regiones" id="regiones">
+      <!--Esto se obtiene del json-->
+      </ul>
+    </section>
+
+    <section class="seccion">
+      <h2>Destinos - <a class="boton2" id="botonDestacado" onclick="mostrarDestacados();">Ver destacados</a></h2>
+      <div class="destinos" id="lista-destinos">
+      </div>
+      <a class="enlace-mas" href="destinos.html">Ver todos los destinos →</a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-contenido">
+      <p class="logo">Explora <span>SV</span></p>
+      <p>Portal turístico creado por el equipo [nombre del equipo] en el curso Desarrollo Web Full Stack Junior · FUSALMO Santa Ana.</p>
+    </div>
+    <ul class="pie-enlaces">
+      <li><a href="destinos.html">Destinos</a></li>
+      <li><a href="planifica.html">Planifica tu viaje</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+    </ul>
+    <p class="derechos">&copy; 2026 Explora SV</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
+ 

@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cascada Los Chorros de la Calera",
+    "region": "Ruta de las Flores",
+    "municipio": "Juayúa",
+    "categoria": "naturaleza",
+    "descripcion": "Conjunto de cascadas que brotan entre la roca volcánica y forman pozas de agua fría rodeadas de vegetación. Se llega por un sendero corto desde el centro de Juayúa.",
+    "queHacer": [
+      "Bañarse en las pozas",
+      "Caminar el sendero desde Juayúa",
+      "Visitar la feria gastronómica de fin de semana"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 3,
+    "horario": "8:00 a. m. – 4:00 p. m.",
+    "comoLlegar": "Desde el parque central de Juayúa, 2 km a pie o en mototaxi hasta la entrada del sendero.",
+    "lat": 13.8436,
+    "lon": -89.7455,
+    "destacado": true
+  },
+  {
+    "id": 2,
+    "nombre": "Concepción de Ataco",
+    "region": "Ruta de las Flores",
+    "municipio": "Concepción de Ataco",
+    "categoria": "cultura",
+    "descripcion": "Pueblo colonial de calles empedradas y murales coloridos, famoso por sus cafés, sus artesanías y su clima fresco de montaña.",
+    "queHacer": [
+      "Recorrer los murales",
+      "Comprar artesanías y textiles",
+      "Tomar café de altura"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 0,
+    "horario": "Abierto todo el día",
+    "comoLlegar": "Por la carretera CA-8 (Ruta de las Flores), a unos 15 minutos de Apaneca.",
+    "lat": 13.8703,
+    "lon": -89.8489,
+    "destacado": true
+  },
+  {
+    "id": 3,
+    "nombre": "Lago de Coatepeque",
+    "region": "Santa Ana y Lago de Coatepeque",
+    "municipio": "El Congo",
+    "categoria": "naturaleza",
+    "descripcion": "Lago de origen volcánico de aguas azul turquesa, rodeado de montañas. Es ideal para paseos en lancha, kayak y restaurantes con vista.",
+    "queHacer": [
+      "Paseo en lancha o kayak",
+      "Comer en un restaurante a la orilla",
+      "Ver el atardecer desde el mirador"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 5,
+    "horario": "7:00 a. m. – 5:00 p. m.",
+    "comoLlegar": "Desde Santa Ana o San Salvador, tomar el desvío a El Congo y bajar por la calle al lago.",
+    "lat": 13.8667,
+    "lon": -89.55,
+    "destacado": true
+  },
+  {
+    "id": 4,
+    "nombre": "Volcán de Santa Ana (Ilamatepec)",
+    "region": "Santa Ana y Lago de Coatepeque",
+    "municipio": "Santa Ana",
+    "categoria": "aventura",
+    "descripcion": "El volcán más alto del país. Su ascenso guiado termina en el borde del cráter, con una laguna verde y vista al Lago de Coatepeque.",
+    "queHacer": [
+      "Ascenso guiado al cráter",
+      "Fotografía de paisajes",
+      "Visitar el Parque Nacional Cerro Verde"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 9,
+    "horario": "Salida guiada: 11:00 a. m.",
+    "comoLlegar": "Llegar al Parque Nacional Cerro Verde; desde ahí sale el grupo con guía y agentes de seguridad.",
+    "lat": 13.8536,
+    "lon": -89.6303,
+    "destacado": true
+  },
+  {
+    "id": 5,
+    "nombre": "Playa El Tunco",
+    "region": "Costa del Bálsamo",
+    "municipio": "Tamanique",
+    "categoria": "playa",
+    "descripcion": "Playa de arena volcánica conocida por su gran roca, sus olas para surfear y su ambiente animado con restaurantes y hostales.",
+    "queHacer": [
+      "Clases de surf",
+      "Ver el atardecer junto a la roca",
+      "Probar mariscos frescos"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 0,
+    "horario": "Abierto todo el día",
+    "comoLlegar": "Por la Carretera del Litoral (CA-2), a unos 40 minutos de San Salvador.",
+    "lat": 13.4936,
+    "lon": -89.3833,
+    "destacado": true
+  },
+  {
+    "id": 6,
+    "nombre": "Playa El Zonte",
+    "region": "Costa del Bálsamo",
+    "municipio": "Chiltiupán",
+    "categoria": "playa",
+    "descripcion": "Playa tranquila de olas constantes, rodeada de acantilados. Es un punto conocido para el surf y para descansar lejos del ruido.",
+    "queHacer": [
+      "Surfear o tomar clases",
+      "Caminar entre las rocas con marea baja",
+      "Descansar en un hostal frente al mar"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 0,
+    "horario": "Abierto todo el día",
+    "comoLlegar": "Por la Carretera del Litoral (CA-2), unos 15 minutos al oeste de El Tunco.",
+    "lat": 13.495,
+    "lon": -89.4417,
+    "destacado": false
+  },
+  {
+    "id": 7,
+    "nombre": "Centro histórico de Suchitoto",
+    "region": "Suchitoto y el norte",
+    "municipio": "Suchitoto",
+    "categoria": "cultura",
+    "descripcion": "Ciudad colonial de calles empedradas, casas de tejas y la iglesia de Santa Lucía. Es un centro de arte, talleres de añil y festivales culturales.",
+    "queHacer": [
+      "Visitar la iglesia de Santa Lucía",
+      "Taller de teñido con añil",
+      "Recorrer galerías y museos"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 0,
+    "horario": "Abierto todo el día",
+    "comoLlegar": "Desde San Salvador, por la carretera a Suchitoto pasando por Aguilares o San Martín.",
+    "lat": 13.9381,
+    "lon": -89.0278,
+    "destacado": true
+  },
+  {
+    "id": 8,
+    "nombre": "Cascada Los Tercios",
+    "region": "Suchitoto y el norte",
+    "municipio": "Suchitoto",
+    "categoria": "naturaleza",
+    "descripcion": "Cascada con formaciones de roca en forma de columnas hexagonales, muy cerca del centro de Suchitoto. Se ve mejor en época de lluvia.",
+    "queHacer": [
+      "Caminata corta hasta la cascada",
+      "Fotografiar las columnas de roca",
+      "Visitar el Lago Suchitlán"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 1,
+    "horario": "8:00 a. m. – 4:00 p. m.",
+    "comoLlegar": "Desde el centro de Suchitoto, unos 2 km por la calle hacia el lago; se recomienda ir con guía local.",
+    "lat": 13.9333,
+    "lon": -89.0222,
+    "destacado": false
+  },
+  {
+    "id": 9,
+    "nombre": "Museo de la Revolución Salvadoreña",
+    "region": "Ruta de Paz",
+    "municipio": "Perquín",
+    "categoria": "cultura",
+    "descripcion": "Museo que cuenta la historia del conflicto armado con objetos, fotografías y testimonios. Está en el pueblo de montaña de Perquín.",
+    "queHacer": [
+      "Recorrido guiado por el museo",
+      "Visitar el campamento guerrillero",
+      "Caminar por el pueblo de Perquín"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 2,
+    "horario": "8:00 a. m. – 4:30 p. m.",
+    "comoLlegar": "Desde San Miguel, por la carretera a Morazán (Ruta de Paz) hasta Perquín.",
+    "lat": 13.9583,
+    "lon": -88.1611,
+    "destacado": false
+  },
+  {
+    "id": 10,
+    "nombre": "Río Sapo",
+    "region": "Ruta de Paz",
+    "municipio": "Arambala",
+    "categoria": "aventura",
+    "descripcion": "Río de aguas cristalinas con pozas y pequeñas cascadas entre pinos. Es una zona protegida ideal para acampar y hacer senderismo.",
+    "queHacer": [
+      "Senderismo con guía",
+      "Acampar junto al río",
+      "Bañarse en las pozas"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 2,
+    "horario": "7:00 a. m. – 4:00 p. m.",
+    "comoLlegar": "Desde Perquín hacia Arambala; la entrada al área protegida se hace con guía de la comunidad.",
+    "lat": 13.93,
+    "lon": -88.12,
+    "destacado": false
+  },
+  {
+    "id": 11,
+    "nombre": "Centro histórico de San Salvador",
+    "region": "San Salvador y alrededores",
+    "municipio": "San Salvador",
+    "categoria": "cultura",
+    "descripcion": "Corazón de la capital, con la Catedral Metropolitana, el Palacio Nacional, el Teatro Nacional y la Biblioteca Nacional renovada.",
+    "queHacer": [
+      "Visitar el Palacio Nacional",
+      "Entrar a la Catedral Metropolitana",
+      "Conocer la Biblioteca Nacional"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 0,
+    "horario": "Abierto todo el día (cada edificio tiene su horario)",
+    "comoLlegar": "Al centro de San Salvador, alrededor de la Plaza Gerardo Barrios.",
+    "lat": 13.6981,
+    "lon": -89.1914,
+    "destacado": false
+  },
+  {
+    "id": 12,
+    "nombre": "Parque Nacional El Boquerón",
+    "region": "San Salvador y alrededores",
+    "municipio": "Santa Tecla",
+    "categoria": "naturaleza",
+    "descripcion": "Parque en la cima del volcán de San Salvador, con senderos y un mirador al enorme cráter, a menos de una hora de la capital.",
+    "queHacer": [
+      "Caminar el sendero al mirador del cráter",
+      "Comer en los restaurantes de la subida",
+      "Comprar plantas y flores"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 1,
+    "horario": "8:00 a. m. – 5:00 p. m.",
+    "comoLlegar": "Desde Santa Tecla, subir por la carretera al Boquerón.",
+    "lat": 13.7347,
+    "lon": -89.2878,
+    "destacado": false
+  },
+  {
+    "id": 13,
+    "nombre": "Playa El Cuco",
+    "region": "Oriente y Golfo de Fonseca",
+    "municipio": "Chirilagua",
+    "categoria": "playa",
+    "descripcion": "Amplia playa de arena oscura y aguas cálidas, muy visitada por familias del oriente del país. Tiene restaurantes y hoteles frente al mar.",
+    "queHacer": [
+      "Nadar y caminar por la playa",
+      "Comer pescado frito",
+      "Ver la puesta de sol"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 0,
+    "horario": "Abierto todo el día",
+    "comoLlegar": "Desde San Miguel, por la carretera a El Cuco (unos 40 minutos).",
+    "lat": 13.17,
+    "lon": -88.11,
+    "destacado": false
+  },
+  {
+    "id": 14,
+    "nombre": "Isla Meanguera del Golfo",
+    "region": "Oriente y Golfo de Fonseca",
+    "municipio": "Meanguera del Golfo",
+    "categoria": "aventura",
+    "descripcion": "Isla del Golfo de Fonseca con playas tranquilas, miradores y comunidades de pescadores. Se llega en lancha desde La Unión.",
+    "queHacer": [
+      "Paseo en lancha por el golfo",
+      "Subir a los miradores",
+      "Probar mariscos con los pescadores"
+    ],
+    "imagen": "img/destinos/tarjeta.jpeg",
+    "precioDesde": 10,
+    "horario": "Lanchas por la mañana",
+    "comoLlegar": "Tomar una lancha en el puerto de La Unión (alrededor de 1 hora de viaje).",
+    "lat": 13.1883,
+    "lon": -87.7111,
+    "destacado": false
+  }
+]

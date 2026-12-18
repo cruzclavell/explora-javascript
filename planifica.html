@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planifica tu viaje | Explora SV</title>
+  <meta name="description" content="Planifica y guarda tus viajes por El Salvador.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body onload="cargarViajes()">
+  <header class="encabezado">
+    <a class="logo" href="index.html">Explora <span>SV</span></a>
+    <nav class="menu" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="destinos.html">Destinos</a></li>
+        <li><a href="favoritos.html">Favoritos</a></li>
+        <li><a href="planifica.html" class="activo" aria-current="page">Planifica tu viaje</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="seccion">
+      <h1>Planifica tu viaje</h1>
+      <p class="seccion-intro">Guarda los viajes que quieres hacer. Se almacenan en una API real (MockAPI).</p>
+
+      <div class="planifica">
+        <!-- FORMULARIO: crea (POST) o edita (PUT) un viaje -->
+        <div class="formulario">
+          <h2 id="titulo-form">Nuevo viaje</h2>
+
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Ej.: Ana López">
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" placeholder="nombre@correo.com">
+          </div>
+          <div class="campo-doble">
+            <div class="campo">
+              <label for="llegada">Fecha de llegada</label>
+              <input type="date" id="llegada">
+            </div>
+            <div class="campo">
+              <label for="personas">Número de personas</label>
+              <input type="number" id="personas" min="1" max="20" value="2">
+            </div>
+          </div>
+          <div class="campo">
+            <label for="region">Región que quieres visitar</label>
+            <select id="region">
+              <option onclick="cargarRegion();">Elige una región</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="comentarios">Comentarios</label>
+            <textarea id="comentarios" rows="3" placeholder="Ej.: viajo con niños y nos gusta la playa"></textarea>
+          </div>
+
+          <div class="botones-form">
+            <button type="button" class="boton" id="boton-guardar" onclick="guardarViaje()">Guardar viaje</button>
+            <button type="button" class="boton boton-claro visible" id="boton-cancelar" onclick="cancelarEdicion()">Cancelar</button>
+          </div>
+          <p id="mensaje-form" class="mensaje"></p>
+        </div>
+
+        <aside class="consejos">
+          <h2>Consejos de viaje</h2>
+          <ul>
+            <li><strong>Mejor época:</strong> la temporada seca va de noviembre a abril.</li>
+            <li><strong>Moneda:</strong> se usa el dólar estadounidense.</li>
+            <li><strong>Protector solar:</strong> indispensable en playas y volcanes.</li>
+            <li><strong>Calzado cómodo:</strong> muchos destinos tienen senderos y calles empedradas.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- LISTA: muestra los viajes guardados (GET) -->
+    <section class="seccion">
+      <h2>Mis viajes</h2>
+      <p id="mensaje-lista" class="mensaje"></p>
+      <div id="lista-viajes" class="viajes"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-contenido">
+      <p class="logo">Explora <span>SV</span></p>
+      <p>Portal turístico creado por el equipo [nombre del equipo] en el curso Desarrollo Web Full Stack Junior · FUSALMO Santa Ana.</p>
+    </div>
+    <ul class="pie-enlaces">
+      <li><a href="destinos.html">Destinos</a></li>
+      <li><a href="planifica.html">Planifica tu viaje</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+    </ul>
+    <p class="derechos">&copy; 2026 Explora SV</p>
+  </footer>
+
+  <script src="js/viajes.js"></script>
+</body>
+</html>
